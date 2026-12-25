@@ -1,0 +1,5 @@
+# dsh-recall bundle patch: insert the host plugin that owns /recall and the recall sidecar.
+- insert:
+    - id: recall
+      name: 'dsh-recall'
+      config: {}

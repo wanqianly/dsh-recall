@@ -1,0 +1,34 @@
+{
+  "name": "dsh-recall",
+  "version": "0.2.0",
+  "description": "铭心（dsh-recall）for DeepSeek Harness: a round header button that turns a message into a per-conversation forced-recall anchor. Gear 1 is editable and closable; gear 2 is locked, immutable and recalled at every step.",
+  "license": "MIT",
+  "author": "wanqianly",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "test/"
+  ],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node --check client.js && node --check index.js"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web" }
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "recall", "focus", "铭心"]
+}
